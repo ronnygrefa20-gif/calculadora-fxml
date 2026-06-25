@@ -1,0 +1,56 @@
+/*
+ * Empty Stylesheet file.
+ */
+
+.mainFxmlClass {
+
+}
+.root{
+    -fx-background-color: #f4f6f8;
+}
+
+.titulo{
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.subtitulo{
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.campo{
+    -fx-pref-width: 300px;
+    -fx-pref-height: 40px;
+
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+
+    -fx-border-color: #dcdcdc;
+    -fx-font-size: 14px;
+}
+
+.resultado{
+    -fx-pref-width: 300px;
+    -fx-pref-height: 45px;
+
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.boton{
+    -fx-pref-width: 60px;
+    -fx-pref-height: 45px;
+
+    -fx-background-radius: 8;
+    -fx-font-size: 16px;
+    -fx-cursor: hand;
+}
+
+.boton:hover{
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.net.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" styleClass="mainFxmlClass" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ec.edu.espoch.calculadorafxml.controlador.interfaz.ControladorInterfazController">
+    <stylesheets>
+        <URL value="@/styles/controladorinterfaz.css"/>
+    </stylesheets>
+<children>
+        <VBox alignment="CENTER"
+      spacing="15">
+    
+      
+    <Label text="Calculadora MVC"/>
+
+    <TextField fx:id="txtN1"
+               promptText="Número 1"/>
+
+    <TextField fx:id="txtN2"
+               promptText="Número 2"/>
+
+    <Button text="Sumar"
+            onAction="#sumar"/>
+
+    <Label fx:id="lblResultado"
+           text="Resultado"/>
+
+</VBox>
+</children>    
+
+</AnchorPane>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.net.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" styleClass="mainFxmlClass" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ec.edu.espoch.calculadorafxml.controlador.interfaz.ControladorInterfazController">
+    <stylesheets>
+        <URL value="@/styles/controladorinterfaz.css"/>
+    </stylesheets>
+     <children>
+
+        <VBox alignment="CENTER" spacing="15"
+              AnchorPane.topAnchor="20"
+              AnchorPane.leftAnchor="20"
+              AnchorPane.rightAnchor="20"
+              AnchorPane.bottomAnchor="20">
+
+            <Label text="Calculadora"
+                   styleClass="titulo"/>
+
+            <TextField fx:id="txtNumero1"
+                       promptText="Ingrese el primer número"
+                       styleClass="campo"/>
+
+            <TextField fx:id="txtNumero2"
+                       promptText="Ingrese el segundo número"
+                       styleClass="campo"/>
+
+            <HBox alignment="CENTER" spacing="10">
+
+                <Button text="+"
+                        onAction="#sumar"
+                        styleClass="boton"/>
+
+                <Button text="-"
+                        onAction="#restar"
+                        styleClass="boton"/>
+
+                <Button text="×"
+                        onAction="#multiplicar"
+                        styleClass="boton"/>
+
+                <Button text="÷"
+                        onAction="#dividir"
+                        styleClass="boton"/>
+
+            </HBox>
+
+            <Label text="Resultado"
+                   styleClass="subtitulo"/>
+
+            <TextField fx:id="txtResultado"
+                       editable="false"
+                       styleClass="resultado"/>
+
+        </VBox>
+
+    </children>
+</AnchorPane>
