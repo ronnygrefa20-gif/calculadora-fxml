@@ -1,31 +1,71 @@
-/*
- * Empty Stylesheet file.
- */
+
 
 .mainFxmlClass {
 
 }
+
 .root{
-    -fx-background-color: #F4F6F9;
-    -fx-padding: 20;
+
+    -fx-background-color:#F4F6F8;
+
+    -fx-padding:30;
+
 }
 
-.label{
-    -fx-font-size: 16px;
+.titulo{
+
+    -fx-font-size:30px;
+
+    -fx-font-weight:bold;
+
+    -fx-text-fill:#1565C0;
+
 }
 
 .text-field{
-    -fx-pref-width: 220;
-    -fx-pref-height: 35;
+
+    -fx-pref-width:280;
+
+    -fx-pref-height:45;
+
+    -fx-font-size:16;
+
+    -fx-background-radius:12;
+
+    -fx-border-radius:12;
+
+    -fx-border-color:#B0BEC5;
+
 }
 
 .button{
-    -fx-background-color: #2563EB;
-    -fx-text-fill: white;
-    -fx-font-weight: bold;
-    -fx-background-radius: 8;
+
+    -fx-background-color:#1976D2;
+
+    -fx-text-fill:white;
+
+    -fx-font-size:16;
+
+    -fx-pref-width:180;
+
+    -fx-pref-height:45;
+
+    -fx-background-radius:12;
+
 }
 
 .button:hover{
-    -fx-background-color: #1D4ED8;
+
+    -fx-background-color:#1565C0;
+
+}
+
+#lblResultado{
+
+    -fx-font-size:30;
+
+    -fx-font-weight:bold;
+
+    -fx-text-fill:#2E7D32;
+
 }

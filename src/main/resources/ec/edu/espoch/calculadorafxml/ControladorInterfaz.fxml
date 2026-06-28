@@ -11,24 +11,38 @@
     <stylesheets>
         <URL value="@/styles/controladorinterfaz.css"/>
     </stylesheets>
-<children>
-        <VBox alignment="CENTER"
-      spacing="15">
     
+<children>
+      <VBox spacing="20"
+      alignment="CENTER"
+      xmlns:fx="http://javafx.com/fxml"
       
-    <Label text="Calculadora MVC"/>
+      stylesheets="@styles/controladorinterfaz.css">
 
-    <TextField fx:id="txtN1"
-               promptText="Número 1"/>
+   
 
-    <TextField fx:id="txtN2"
-               promptText="Número 2"/>
+    <Label
+        text="Calculadora"
+        styleClass="titulo"/>
 
-    <Button text="Sumar"
-            onAction="#sumar"/>
+    <TextField
+        fx:id="txtNumero1"
+        promptText="Ingrese el primer número"/>
 
-    <Label fx:id="lblResultado"
-           text="Resultado"/>
+    <TextField
+        fx:id="txtNumero2"
+        promptText="Ingrese el segundo número"/>
+
+    <Button
+        text="SUMAR"
+        onAction="#sumar"/>
+
+    <Label
+        text="Resultado"/>
+
+    <Label
+        fx:id="lblResultado"
+        text="0"/>
 
 </VBox>
 </children>    

@@ -9,6 +9,7 @@ import java.net.URL;
 import java.util.ResourceBundle;
 import javafx.fxml.FXML;
 import javafx.fxml.Initializable;
+import javafx.scene.control.Alert;
 import javafx.scene.control.Label;
 import javafx.scene.control.TextField;
 
@@ -23,11 +24,11 @@ public class ControladorInterfazController implements Initializable {
         // TODO
     }    
      
-     @FXML
-    private TextField txtN1;
+      @FXML
+    private TextField txtNumero1;
 
     @FXML
-    private TextField txtN2;
+    private TextField txtNumero2;
 
     @FXML
     private Label lblResultado;
@@ -46,18 +47,23 @@ public class ControladorInterfazController implements Initializable {
 
         try {
 
-            double resultado =
-                    controladorModelo.sumar(
-                            txtN1.getText(),
-                            txtN2.getText());
+            double resultado = controladorModelo.sumar(
+                    txtNumero1.getText(),
+                    txtNumero2.getText());
 
-            lblResultado.setText(
-                    "Resultado: " + resultado);
+            lblResultado.setText(String.valueOf(resultado));
 
         } catch (Exception e) {
 
-            lblResultado.setText(
-                    "Ingrese valores válidos");
+            Alert alerta = new Alert(Alert.AlertType.ERROR);
+
+            alerta.setTitle("Error");
+
+            alerta.setHeaderText(null);
+
+            alerta.setContentText("Ingrese solamente números.");
+
+            alerta.showAndWait();
 
         }
 

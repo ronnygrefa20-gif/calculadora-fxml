@@ -10,35 +10,28 @@ import ec.edu.espoch.calculadorafxml.modelo.objeto.Calculadora;
 
 
 
+
 public class controladorModelo {
     
- private Calculadora calculadora;
-private Intercalculadora operaciones;
-
-    public controladorModelo(Intercalculadora operaciones) {
-        calculadora = new Calculadora();
-        this.operaciones = operaciones;
-    }
-
-
+    private Calculadora calculadora;
+    private Intercalculadora acceso;
 
     public controladorModelo() {
 
         calculadora = new Calculadora();
-        operaciones = new Calculadoras();
+        acceso = new Calculadoras();
 
     }
 
     public double sumar(String n1, String n2) {
 
-        double num1 = Double.parseDouble(n1);
-        double num2 = Double.parseDouble(n2);
+        calculadora.setN1(Double.parseDouble(n1));
+        calculadora.setN2(Double.parseDouble(n2));
 
-        calculadora.setN1(num1);
-        calculadora.setN2(num2);
+        return acceso.sumar(calculadora);
 
-        return operaciones.sumar(calculadora);
     }
+
 
 }
 
